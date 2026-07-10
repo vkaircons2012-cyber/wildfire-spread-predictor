@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-textMain antialiased font-sans overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-cards/80 backdrop-blur-xl border border-white/5 shadow-2xl;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom Scrollbar for inner elements */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Premium Leaflet Map Overrides */
+.leaflet-container {
+  background-color: #08111F !important;
+  font-family: 'Inter', sans-serif;
+}
+.leaflet-control-zoom {
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5) !important;
+}
+.leaflet-control-zoom a {
+  background-color: #101B2D !important;
+  color: #94A3B8 !important;
+  border-color: rgba(255,255,255,0.05) !important;
+}
+.leaflet-control-zoom a:hover {
+  color: #F8FAFC !important;
+  background-color: #1e293b !important;
+}
+.leaflet-control-attribution {
+  background: rgba(8, 17, 31, 0.7) !important;
+  backdrop-filter: blur(4px);
+  color: #94A3B8 !important;
+}
+.leaflet-control-attribution a {
+  color: #3B82F6 !important;
+}
